@@ -16,6 +16,14 @@ Agents lie about success, so every claim in the system is backed by an artifact 
 - [Merge economics](docs/economics.md)
 - [Case studies](docs/case-studies.md) — the gates in practice, with real failures — what actually determines whether a PR merges: velocity data, not code quality alone
 
+## Snippets
+
+Copy-paste reference cards, written to be quotable:
+
+- [The red-green gate](snippets/red-green-gate.md)
+- [OSS merge economics](snippets/oss-merge-economics.md)
+- [Next.js static export basepath fetch bug](snippets/nextjs-static-export-basepath-fetch.md)
+
 ## Non-goals
 
 This is not a framework you install. It is a set of invariants you can implement in a hundred lines of glue code around whatever agents you already run.
