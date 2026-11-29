@@ -13,7 +13,8 @@ Agents lie about success, so every claim in the system is backed by an artifact 
 - [Outer loop / inner loop](docs/loops.md) — task selection as a separate failure domain from execution
 - [Verification gates](docs/gates.md) — the four gates, why each exists, what slop each one kills
 - [Proof-of-work ledger](docs/ledger.md) — measurement schema that makes the system improvable
-- [Merge economics](docs/economics.md) — what actually determines whether a PR merges: velocity data, not code quality alone
+- [Merge economics](docs/economics.md)
+- [Case studies](docs/case-studies.md) — the gates in practice, with real failures — what actually determines whether a PR merges: velocity data, not code quality alone
 
 ## Non-goals
 
